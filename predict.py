@@ -2,10 +2,7 @@ import pandas as pd
 import joblib
 
 def predict_yield(new_data):
-    """
-    Predicts crop yield using the saved models.
-    new_data: pandas DataFrame containing the input features.
-    """
+
     print("--- Running Predictions ---")
     
     # Load saved encoders, scaler, and models

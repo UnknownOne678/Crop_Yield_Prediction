@@ -1,7 +1,7 @@
 # Crop Yield Prediction - Minor Project
 
 ## Project Overview
-This project is developed as part of our 6th-semester minor project. The main goal is to build a reliable Machine Learning system to predict crop yields (hg/ha) based on environmental data. We have implemented a full pipeline that handles data cleaning, feature encoding, and multi-model regression to analyze agricultural output.
+This project is developed as part of our 6th-semester minor project. The main goal is to build a reliable Machine Learning system to predict crop yields (hg/ha) based on environmental data. We have implemented a full pipeline that handles data cleaning, feature encoding, and multi-model regression to analyze agricultural output. We used SVR, Decision tree and Random forest regression and compared the results.
 
 ## Tech Stack
 - **Language:** Python 3.x
